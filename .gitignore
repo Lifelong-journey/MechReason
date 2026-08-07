@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+.env
+.env.*
+!.env.example
+
+outputs/
+parsed/
+meta/
+pdfs/
+close_source/
+
+.DS_Store
+Thumbs.db
+
